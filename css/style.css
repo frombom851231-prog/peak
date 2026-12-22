@@ -1,0 +1,41 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: lightpink;
+    padding: 10px 0;
+    z-index: 9;
+}
+
+header ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+ #fp-nav ul li a span{
+    background-color: red;
+ }
+
+
+  #fp-nav ul li a.active span{
+    background-color: green;
+  }
