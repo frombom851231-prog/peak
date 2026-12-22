@@ -1,23 +1,19 @@
 $(function () {
-    $('#minah').fullpage({
-        anchors: ['menu1', 'menu2', 'menu3', 'menu4', 'menu5'],
-        sectionsColor: ['#aaa', '#bbb', '#ccc', '#ddd', '#eee', '#555'],
+    $('#peaksign').fullpage({
+        anchors: ['home', 'about', 'portfolio', 'process', 'contact', 'footer'],
+        menu: '#menu',
+        sectionsColor: ['#202020', '#f7f5f1', '#eeeeee', '#ffffff', '#202020', '#111111'],
         navigation: true,
         navigationPosition: 'right',
-        navigationTooltips: ['영역1', '영역2', '영역3', '영역4', '영역5', '푸터'],
-        //키보드로 스크롤 안되게 할때
-        //keyboardScrolling :false,
+        navigationTooltips: ['홈', '회사소개', '제작분야', '작업과정', '문의', '푸터'],
         responsiveWidth: 1000,
         afterLoad: function (anchorLink, index) {
-            console.log(index)
+            console.log(index);
             if (index > 1) {
-                $('header').css('background', 'yellow')
+                $('header').css({'background': '#ffffff', 'color': '#222222'});
             } else {
-                $('header').css('background', 'lightpink')
-            }
-            if (index == 6){
-                alert('마지막영역이야')
+                $('header').css({'background': '#202020', 'color': '#ffffff'});
             }
         }
-    })
-})
+    });
+});
